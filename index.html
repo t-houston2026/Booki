@@ -10,80 +10,247 @@
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
         integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
     <div class="main-container">
-        <header></header>
-        <main>
-            <div class="accommodation-and-popular">
-                <section class="accommodation">
+        <header class="header">
+            <a class="logo" href="#" aria-label="Booki home">
+                <img src="./images/logo/Booki.png" alt="Booki">
+            </a>
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#accommodation">Accommodation</a>
+                <a class="nav-link" href="#activities">Things to Do</a>
+            </nav>
+        </header>
 
-                </section>
-                <section class="popular">
+        <main>
+            <section class="search-section">
+                <h1>Find a place to stay for your dream vacation</h1>
+                <p class="search-subtitle">In the heart of the city or surrounded by nature</p>
+
+                <form class="search-form" role="search">
+                    <span class="location-icon" aria-hidden="true">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+                    <label class="sr-only" for="destination">Where are you going?</label>
+                    <input id="destination" type="search" value="Marseille, France">
+                    <button type="submit" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <span>Search</span>
+                    </button>
+                </form>
+
+                <div class="filters">
+                    <h2>Filters</h2>
+                    <div class="filter-list">
+                        <button class="filter-button" type="button">
+                            <span class="filter-icon"><i class="fa-solid fa-money-bill-wave"></i></span>
+                            Budget
+                        </button>
+                        <button class="filter-button" type="button">
+                            <span class="filter-icon"><i class="fa-solid fa-person"></i></span>
+                            Family friendly
+                        </button>
+                        <button class="filter-button" type="button">
+                            <span class="filter-icon"><i class="fa-solid fa-heart"></i></span>
+                            Romantic
+                        </button>
+                        <button class="filter-button" type="button">
+                            <span class="filter-icon"><i class="fa-solid fa-fire"></i></span>
+                            Our top picks
+                        </button>
+                    </div>
+                </div>
+
+                <p class="search-info">
+                    <span class="info-icon"><i class="fa-solid fa-info"></i></span>
+                    There are over 500 available places to stay in this city
+                </p>
+            </section>
+
+            <div class="accommodation-and-popular">
+                <section class="popular" aria-labelledby="popular-title">
                     <div class="popular-title">
-                        <h2 class="section-title">Most popular</h2>
+                        <h2 id="popular-title" class="section-title">Most Popular</h2>
                         <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
                     </div>
                     <div class="popular-cards">
-                        <article class="card">
-                            <img src="./images/accommodation/emile-guillemot.jpg" alt="Image of hotel room showing bed">
+                        <article class="card popular-card">
+                            <img src="./images/accommodation/emile-guillemot.jpg" alt="Morning Sun Hotel room">
                             <div class="card-content">
                                 <div class="card-txt">
-                                    <h3 class="card-title">Hôtel Le soleil du matin</h3>
-                                    <p class="card-subtitle">From <span class="euro">€</span>128 per night</p>
+                                    <h3 class="card-title">Morning Sun Hotel</h3>
+                                    <p class="card-subtitle">Starting at <span class="euro">€</span>128/night</p>
                                 </div>
-                                <div class="card-rating">
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-regular fa-star" aria-hidden="true"></i>
-                                    <span class="sr-only">Rated 4 out of 5</span>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
                                 </div>
                             </div>
                         </article>
-                        <article class="card">
-                            <img src="./images/accommodation/aw-creative.jpg" alt="Image of hotel room showing bed">
+
+                        <article class="card popular-card">
+                            <img src="./images/accommodation/aw-creative.jpg" alt="Bed and Breakfast room">
                             <div class="card-content">
                                 <div class="card-txt">
-                                    <h3 class="card-title">Chambres d’hôtes Au cœur de l’eau</h3>
-                                    <p class="card-subtitle">From <span class="euro">€</span>71 per night</p>
+                                    <h3 class="card-title">Water's Edge Bed & Breakfast</h3>
+                                    <p class="card-subtitle">Starting at <span class="euro">€</span>71/night</p>
                                 </div>
-                                <div class="card-rating">
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-regular fa-star" aria-hidden="true"></i>
-                                    <span class="sr-only">Rated 4 out of 5</span>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
                                 </div>
                             </div>
                         </article>
-                        <article class="card">
-                            <img src="./images/accommodation/febrian-zakaria2.jpg" alt="Image of hotel room showing bed">
+
+                        <article class="card popular-card">
+                            <img src="./images/accommodation/febrian-zakaria2.jpg" alt="Blue and White Hotel room">
                             <div class="card-content">
                                 <div class="card-txt">
-                                    <h3 class="card-title">Hôtel Bleu et Blanc</h3>
-                                    <p class="card-subtitle">From <span class="euro">€</span>68 per night</p>
+                                    <h3 class="card-title">Blue and White Hotel</h3>
+                                    <p class="card-subtitle">Starting at <span class="euro">€</span>68/night</p>
                                 </div>
-                                <div class="card-rating">
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                                    <i class="fa-xs fa-regular fa-star" aria-hidden="true"></i>
-                                    <span class="sr-only">Rated 4 out of 5</span>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
                                 </div>
                             </div>
                         </article>
                     </div>
                 </section>
+
+                <section class="accommodation" id="accommodation" aria-labelledby="accommodation-title">
+                    <h2 id="accommodation-title" class="section-title">Marseille Accommodation</h2>
+                    <div class="accommodation-cards">
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/fred-kleber.jpg" alt="Port Hotel bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">The Port Hotel</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>52/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/reisetopia.jpg" alt="Amina Hotel bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">Amina's Hotel</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>62/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/marcus-loke.jpg" alt="Seagulls Hotel bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">Seagulls Hotel</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>76/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/nicate-lee.jpg" alt="Hotel of the Sea bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">Hotel of the Sea</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>46/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/annie-spratt.jpg" alt="La Canebiere Inn bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">La Canebière Inn</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>23/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card accommodation-card">
+                            <img src="./images/accommodation/febrian-zakaria.jpg" alt="The Basket Inn bedroom">
+                            <div class="card-content">
+                                <h3 class="card-title">The Basket Inn</h3>
+                                <p class="card-subtitle">Starting at <span class="euro">€</span>96/night</p>
+                                <div class="card-rating" aria-label="Rated 4 out of 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <button class="show-more" type="button">Show more</button>
+                </section>
             </div>
+
+            <section class="activities" id="activities" aria-labelledby="activities-title">
+                <h2 id="activities-title" class="section-title">Things to Do in Marseille</h2>
+                <div class="activity-cards">
+                    <article class="card activity-card">
+                        <img src="./images/activites/Eiffel Tower.jpg" alt="Old Port in Marseille">
+                        <h3 class="card-title">The Old Port</h3>
+                    </article>
+                    <article class="card activity-card">
+                        <img src="./images/activites/Montmartre.jpg" alt="Fort of Pomegues">
+                        <h3 class="card-title">Fort of Pomegues</h3>
+                    </article>
+                    <article class="card activity-card">
+                        <img src="./images/activites/Louvre.jpg" alt="Calanques National Park">
+                        <h3 class="card-title">Calanques National Park</h3>
+                    </article>
+                    <article class="card activity-card">
+                        <img src="./images/activites/Notre dame.jpg" alt="Notre-Dame de la Garde">
+                        <h3 class="card-title">Notre-Dame de la Garde</h3>
+                    </article>
+                </div>
+            </section>
         </main>
-        <footer></footer>
+
+        <footer class="footer">
+            <section>
+                <h2>About</h2>
+                <a href="#">Using the Website</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Data and Privacy</a>
+            </section>
+            <section>
+                <h2>Our Accommodation</h2>
+                <a href="#">Our Quality Promise</a>
+                <a href="#">Add Your Hotel</a>
+            </section>
+            <section>
+                <h2>Support</h2>
+                <a href="#">Help Center</a>
+                <a href="#">Contact Us</a>
+            </section>
+        </footer>
     </div>
 </body>
 
